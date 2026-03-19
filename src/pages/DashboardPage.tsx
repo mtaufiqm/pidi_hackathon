@@ -77,7 +77,7 @@ export function DashboardPage(): JSX.Element {
     const geoJsonRef = useRef<L.GeoJSON>(null);
     const [selectedRegion, setSelectedRegion] = useState<GeographyProperties | null>(null);
     const [geoJsonData, setGeoJsonData] = useState<GeoJSONData | null>(null);
-    const [mapReady, setMapReady] = useState(false);
+    // const [mapReady, setMapReady] = useState(false);
 
     // Auto-fit map to show all regions
     useEffect(() => {
