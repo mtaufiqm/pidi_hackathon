@@ -1,0 +1,160 @@
+{
+  "data": [
+    {
+      "month": "2025-01",
+      "totals": {
+        "total_rice_production_ton": 117333.1,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -38575.4,
+        "average_price_per_kg_idr": 12435
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-02",
+      "totals": {
+        "total_rice_production_ton": 123506.0,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -32402.5,
+        "average_price_per_kg_idr": 12515
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-03",
+      "totals": {
+        "total_rice_production_ton": 133386.48,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -22522.02,
+        "average_price_per_kg_idr": 12605
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-04",
+      "totals": {
+        "total_rice_production_ton": 142033.9,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -13874.6,
+        "average_price_per_kg_idr": 12710
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-05",
+      "totals": {
+        "total_rice_production_ton": 135857.4,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -20051.1,
+        "average_price_per_kg_idr": 12795
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-06",
+      "totals": {
+        "total_rice_production_ton": 129199.32,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -26709.18,
+        "average_price_per_kg_idr": 12900
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-07",
+      "totals": {
+        "total_rice_production_ton": 122865.82,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -33042.68,
+        "average_price_per_kg_idr": 13005
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-08",
+      "totals": {
+        "total_rice_production_ton": 116533.12,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -39375.38,
+        "average_price_per_kg_idr": 13165
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-09",
+      "totals": {
+        "total_rice_production_ton": 113700.2,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -42208.3,
+        "average_price_per_kg_idr": 14075
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 3,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-10",
+      "totals": {
+        "total_rice_production_ton": 118750.16,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -37158.34,
+        "average_price_per_kg_idr": 14150
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-11",
+      "totals": {
+        "total_rice_production_ton": 126506.0,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -29402.5,
+        "average_price_per_kg_idr": 14200
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    },
+    {
+      "month": "2025-12",
+      "totals": {
+        "total_rice_production_ton": 133096.68,
+        "total_monthly_consumption_ton": 155908.5,
+        "net_supply_ton": -22811.82,
+        "average_price_per_kg_idr": 14265
+      },
+      "alert_summary": {
+        "PRICE_ANOMALY": 0,
+        "SUPPLY_DEFICIT": 4
+      }
+    }
+  ]
+}
